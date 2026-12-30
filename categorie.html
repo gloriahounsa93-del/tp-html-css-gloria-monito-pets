@@ -1,107 +1,350 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monito – Category</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body class="inner">
-
-  <header class="site-header">
-    <details class="menu">
-      <summary><span aria-hidden="true">☰</span> <span class="sr-only">Menu</span></summary>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="categorie.html" aria-current="page">Category</a></li>
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </details>
-    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Monito, pets for best" width="115" height="40"></a>
-    <div class="actions">
-      <label class="sr-only" for="search">Search</label>
-      <input class="search" type="search" id="search" placeholder="Search something here!">
-      <a class="btn join" href="#contact">Join the community</a>
-      <span class="currency">VND</span>
-    </div>
-  </header>
-
-  <main>
-    <section class="banner" id="intro">
-      <img src="images/category-banner.png" alt="">
-      <div>
-        <h1>One More Friend</h1>
-        <p>Thousands More Fun!</p>
-        <a class="btn" href="#list">Explore Now</a>
-      </div>
-    </section>
-
-    <section class="section catalog" aria-labelledby="list">
-      <form class="filters" aria-label="Filter">
-        <fieldset>
-          <legend>Gender</legend>
-          <label><input type="checkbox"> Male</label>
-          <label><input type="checkbox"> Female</label>
-        </fieldset>
-        <fieldset>
-          <legend>Color</legend>
-          <label><input type="checkbox"> Red</label>
-          <label><input type="checkbox"> Apricot</label>
-          <label><input type="checkbox"> Black</label>
-          <label><input type="checkbox"> Black &amp; White</label>
-          <label><input type="checkbox"> Silver</label>
-          <label><input type="checkbox"> Tan</label>
-        </fieldset>
-        <fieldset>
-          <legend>Breed</legend>
-          <label><input type="checkbox"> Small</label>
-          <label><input type="checkbox"> Medium</label>
-          <label><input type="checkbox"> Large</label>
-        </fieldset>
-      </form>
-
-      <div>
-        <h2 id="list">Small Dog</h2>
-        <ul class="grid">
-          <li class="card-wrapper"><article class="card"><img src="images/pet-1.png" alt="Pomeranian White puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pomeranian White</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">6.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-2.png" alt="Poodle Tiny Yellow puppy" width="264" height="264"><h3><a href="produit.html">MO502 - Poodle Tiny Yellow</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">3.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-3.png" alt="Poodle Tiny Sepia puppy" width="264" height="264"><h3><a href="produit.html">MO102 - Poodle Tiny Sepia</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">4.000.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-4.png" alt="Alaskan Malamute Grey puppy" width="264" height="264"><h3><a href="produit.html">MO512 - Alaskan Malamute Grey</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">8.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-5.png" alt="Pembroke Corgi Cream puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pembroke Corgi Cream</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">7.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-6.png" alt="Pembroke Corgi Tricolor puppy" width="264" height="264"><h3><a href="produit.html">MO502 - Pembroke Corgi Tricolor</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">9.000.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-7.png" alt="Pomeranian White puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pomeranian White</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">6.500.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-8.png" alt="Poodle Tiny Dairy Cow puppy" width="264" height="264"><h3><a href="produit.html">MO512 - Poodle Tiny Dairy Cow</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">5.000.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-1.png" alt="Pomeranian White puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pomeranian White</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">6.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-2.png" alt="Poodle Tiny Yellow puppy" width="264" height="264"><h3><a href="produit.html">MO502 - Poodle Tiny Yellow</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">3.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-3.png" alt="Poodle Tiny Sepia puppy" width="264" height="264"><h3><a href="produit.html">MO102 - Poodle Tiny Sepia</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">4.000.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-4.png" alt="Alaskan Malamute Grey puppy" width="264" height="264"><h3><a href="produit.html">MO512 - Alaskan Malamute Grey</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">8.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-5.png" alt="Pembroke Corgi Cream puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pembroke Corgi Cream</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">7.900.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-6.png" alt="Pembroke Corgi Tricolor puppy" width="264" height="264"><h3><a href="produit.html">MO502 - Pembroke Corgi Tricolor</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">9.000.000 VND</p></article></li>
-          <li class="card-wrapper"><article class="card"><img src="images/pet-7.png" alt="Pomeranian White puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pomeranian White</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">6.500.000 VND</p></article></li>
-        </ul>
-        <nav class="pager" aria-label="Pagination">
-          <a href="categorie.html">1</a>
-          <a href="categorie.html">2</a>
-          <a href="categorie.html">3</a>
-          <a href="categorie.html">4</a>
-          <a href="categorie.html">20</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Monito – Category</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="inner">
+    <header class="site-header">
+      <details class="menu">
+        <summary>
+          <span aria-hidden="true">☰</span> <span class="sr-only">Menu</span>
+        </summary>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="categorie.html" aria-current="page">Category</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
         </nav>
+      </details>
+      <a class="logo" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Monito, pets for best"
+          width="115"
+          height="40"
+      /></a>
+      <div class="actions">
+        <label class="sr-only" for="search">Search</label>
+        <input
+          class="search"
+          type="search"
+          id="search"
+          placeholder="Search something here!"
+        />
+        <a class="btn join" href="#contact">Join the community</a>
+        <span class="currency">VND</span>
       </div>
-    </section>
-  </main>
+    </header>
 
-  <footer class="site-footer" id="contact">
-    <p>Register now so you don't miss our programs</p>
-    <form>
-      <label for="email">Your email</label>
-      <input type="email" id="email" name="email" autocomplete="email" required>
-      <button class="btn" type="submit">Subscribe Now</button>
-    </form>
-    <p>© 2022 Monito. All rights reserved.</p>
-  </footer>
+    <main>
+      <section class="banner" id="intro">
+        <img src="images/category-banner.png" alt="" />
+        <div>
+          <h1>One More Friend</h1>
+          <p>Thousands More Fun!</p>
+          <a class="btn" href="#list">Explore Now</a>
+        </div>
+      </section>
 
-</body>
+      <section class="section catalog" aria-labelledby="list">
+        <form class="filters" aria-label="Filter">
+          <fieldset>
+            <legend>Gender</legend>
+            <label><input type="checkbox" /> Male</label>
+            <label><input type="checkbox" /> Female</label>
+          </fieldset>
+          <fieldset>
+            <legend>Color</legend>
+            <label><input type="checkbox" /> Red</label>
+            <label><input type="checkbox" /> Apricot</label>
+            <label><input type="checkbox" /> Black</label>
+            <label><input type="checkbox" /> Black &amp; White</label>
+            <label><input type="checkbox" /> Silver</label>
+            <label><input type="checkbox" /> Tan</label>
+          </fieldset>
+          <fieldset>
+            <legend>Breed</legend>
+            <label><input type="checkbox" /> Small</label>
+            <label><input type="checkbox" /> Medium</label>
+            <label><input type="checkbox" /> Large</label>
+          </fieldset>
+        </form>
+
+        <div>
+          <h2 id="list">Small Dog</h2>
+          <ul class="grid">
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-1.png"
+                  alt="Pomeranian White puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO231 - Pomeranian White</a></h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">6.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-2.png"
+                  alt="Poodle Tiny Yellow puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO502 - Poodle Tiny Yellow</a></h3>
+                <p>
+                  Gene: <strong>Female</strong> · Age:
+                  <strong>02 months</strong>
+                </p>
+                <p class="price">3.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-3.png"
+                  alt="Poodle Tiny Sepia puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO102 - Poodle Tiny Sepia</a></h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">4.000.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-4.png"
+                  alt="Alaskan Malamute Grey puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3>
+                  <a href="produit.html">MO512 - Alaskan Malamute Grey</a>
+                </h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">8.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-5.png"
+                  alt="Pembroke Corgi Cream puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO231 - Pembroke Corgi Cream</a></h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">7.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-6.png"
+                  alt="Pembroke Corgi Tricolor puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3>
+                  <a href="produit.html">MO502 - Pembroke Corgi Tricolor</a>
+                </h3>
+                <p>
+                  Gene: <strong>Female</strong> · Age:
+                  <strong>02 months</strong>
+                </p>
+                <p class="price">9.000.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-7.png"
+                  alt="Pomeranian White puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO231 - Pomeranian White</a></h3>
+                <p>
+                  Gene: <strong>Female</strong> · Age:
+                  <strong>02 months</strong>
+                </p>
+                <p class="price">6.500.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-8.png"
+                  alt="Poodle Tiny Dairy Cow puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3>
+                  <a href="produit.html">MO512 - Poodle Tiny Dairy Cow</a>
+                </h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">5.000.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-1.png"
+                  alt="Pomeranian White puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO231 - Pomeranian White</a></h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">6.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-2.png"
+                  alt="Poodle Tiny Yellow puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO502 - Poodle Tiny Yellow</a></h3>
+                <p>
+                  Gene: <strong>Female</strong> · Age:
+                  <strong>02 months</strong>
+                </p>
+                <p class="price">3.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-3.png"
+                  alt="Poodle Tiny Sepia puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO102 - Poodle Tiny Sepia</a></h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">4.000.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-4.png"
+                  alt="Alaskan Malamute Grey puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3>
+                  <a href="produit.html">MO512 - Alaskan Malamute Grey</a>
+                </h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">8.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-5.png"
+                  alt="Pembroke Corgi Cream puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO231 - Pembroke Corgi Cream</a></h3>
+                <p>
+                  Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+                </p>
+                <p class="price">7.900.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-6.png"
+                  alt="Pembroke Corgi Tricolor puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3>
+                  <a href="produit.html">MO502 - Pembroke Corgi Tricolor</a>
+                </h3>
+                <p>
+                  Gene: <strong>Female</strong> · Age:
+                  <strong>02 months</strong>
+                </p>
+                <p class="price">9.000.000 VND</p>
+              </article>
+            </li>
+            <li class="card-wrapper">
+              <article class="card">
+                <img
+                  src="images/pet-7.png"
+                  alt="Pomeranian White puppy"
+                  width="264"
+                  height="264"
+                />
+                <h3><a href="produit.html">MO231 - Pomeranian White</a></h3>
+                <p>
+                  Gene: <strong>Female</strong> · Age:
+                  <strong>02 months</strong>
+                </p>
+                <p class="price">6.500.000 VND</p>
+              </article>
+            </li>
+          </ul>
+          <nav class="pager" aria-label="Pagination">
+            <a href="categorie.html">1</a>
+            <a href="categorie.html">2</a>
+            <a href="categorie.html">3</a>
+            <a href="categorie.html">4</a>
+            <a href="categorie.html">20</a>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <p>Register now so you don't miss our programs</p>
+      <form>
+        <label for="email">Your email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          autocomplete="email"
+          required
+        />
+        <button class="btn" type="submit">Subscribe Now</button>
+      </form>
+      <p>© 2022 Monito. All rights reserved.</p>
+    </footer>
+  </body>
 </html>

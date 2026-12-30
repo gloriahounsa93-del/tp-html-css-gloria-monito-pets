@@ -1,113 +1,250 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Monito – Product detail</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body class="inner">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Monito – Product detail</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="inner">
+    <header class="site-header">
+      <details class="menu">
+        <summary>
+          <span aria-hidden="true">☰</span> <span class="sr-only">Menu</span>
+        </summary>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="categorie.html">Category</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </details>
+      <a class="logo" href="index.html"
+        ><img
+          src="images/logo.svg"
+          alt="Monito, pets for best"
+          width="115"
+          height="40"
+      /></a>
+      <div class="actions">
+        <label class="sr-only" for="search">Search</label>
+        <input
+          class="search"
+          type="search"
+          id="search"
+          placeholder="Search something here!"
+        />
+        <a class="btn join" href="#contact">Join the community</a>
+        <span class="currency">VND</span>
+      </div>
+    </header>
 
-  <header class="site-header">
-    <details class="menu">
-      <summary><span aria-hidden="true">☰</span> <span class="sr-only">Menu</span></summary>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="categorie.html">Category</a></li>
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+    <main>
+      <section class="section detail">
+        <div class="gallery">
+          <input
+            type="radio"
+            name="photo"
+            id="p1"
+            aria-label="Photo 1"
+            checked
+          />
+          <input type="radio" name="photo" id="p2" aria-label="Photo 2" />
+          <input type="radio" name="photo" id="p3" aria-label="Photo 3" />
+          <input type="radio" name="photo" id="p4" aria-label="Photo 4" />
+          <input type="radio" name="photo" id="p5" aria-label="Photo 5" />
+          <img
+            class="photo photo-1"
+            src="images/shiba-1.png"
+            alt="Shiba Inu, photo 1"
+          />
+          <img
+            class="photo photo-2"
+            src="images/shiba-2.png"
+            alt="Shiba Inu, photo 2"
+          />
+          <img
+            class="photo photo-3"
+            src="images/shiba-3.png"
+            alt="Shiba Inu, photo 3"
+          />
+          <img
+            class="photo photo-4"
+            src="images/shiba-4.png"
+            alt="Shiba Inu, photo 4"
+          />
+          <img
+            class="photo photo-5"
+            src="images/shiba-5.png"
+            alt="Shiba Inu, photo 5"
+          />
+          <div class="thumbs">
+            <label for="p1"
+              ><img src="images/shiba-1.png" alt="Thumbnail 1"
+            /></label>
+            <label for="p2"
+              ><img src="images/shiba-2.png" alt="Thumbnail 2"
+            /></label>
+            <label for="p3"
+              ><img src="images/shiba-3.png" alt="Thumbnail 3"
+            /></label>
+            <label for="p4"
+              ><img src="images/shiba-4.png" alt="Thumbnail 4"
+            /></label>
+            <label for="p5"
+              ><img src="images/shiba-5.png" alt="Thumbnail 5"
+            /></label>
+          </div>
+        </div>
+
+        <div>
+          <h1>Shiba Inu Sepia</h1>
+          <p class="price">34.000.000 VND</p>
+          <a class="btn" href="#contact">Contact us</a>
+          <a class="btn btn-outline" href="#contact">Chat with Monito</a>
+          <table>
+            <tr>
+              <th scope="row">SKU</th>
+              <td>#1000078</td>
+            </tr>
+            <tr>
+              <th scope="row">Gender</th>
+              <td>Female</td>
+            </tr>
+            <tr>
+              <th scope="row">Age</th>
+              <td>2 Months</td>
+            </tr>
+            <tr>
+              <th scope="row">Size</th>
+              <td>Small</td>
+            </tr>
+            <tr>
+              <th scope="row">Color</th>
+              <td>Apricot &amp; Tan</td>
+            </tr>
+            <tr>
+              <th scope="row">Vaccinated</th>
+              <td>Yes</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+      <section class="section pets" aria-labelledby="cust">
+        <div class="section-head">
+          <div>
+            <p>Happy families</p>
+            <h2 id="cust">Our lovely customer</h2>
+          </div>
+        </div>
+        <ul class="brands customers">
+          <li>
+            <img src="images/customer-1.png" alt="Customer with a pet 1" />
+          </li>
+          <li>
+            <img src="images/customer-2.png" alt="Customer with a pet 2" />
+          </li>
+          <li>
+            <img src="images/customer-3.png" alt="Customer with a pet 3" />
+          </li>
+          <li>
+            <img src="images/customer-4.png" alt="Customer with a pet 4" />
+          </li>
+          <li>
+            <img src="images/customer-5.png" alt="Customer with a pet 5" />
+          </li>
         </ul>
-      </nav>
-    </details>
-    <a class="logo" href="index.html"><img src="images/logo.svg" alt="Monito, pets for best" width="115" height="40"></a>
-    <div class="actions">
-      <label class="sr-only" for="search">Search</label>
-      <input class="search" type="search" id="search" placeholder="Search something here!">
-      <a class="btn join" href="#contact">Join the community</a>
-      <span class="currency">VND</span>
-    </div>
-  </header>
+      </section>
 
-  <main>
-    <section class="section detail">
-      <div class="gallery">
-        <input type="radio" name="photo" id="p1" aria-label="Photo 1" checked>
-        <input type="radio" name="photo" id="p2" aria-label="Photo 2">
-        <input type="radio" name="photo" id="p3" aria-label="Photo 3">
-        <input type="radio" name="photo" id="p4" aria-label="Photo 4">
-        <input type="radio" name="photo" id="p5" aria-label="Photo 5">
-        <img class="photo photo-1" src="images/shiba-1.png" alt="Shiba Inu, photo 1">
-        <img class="photo photo-2" src="images/shiba-2.png" alt="Shiba Inu, photo 2">
-        <img class="photo photo-3" src="images/shiba-3.png" alt="Shiba Inu, photo 3">
-        <img class="photo photo-4" src="images/shiba-4.png" alt="Shiba Inu, photo 4">
-        <img class="photo photo-5" src="images/shiba-5.png" alt="Shiba Inu, photo 5">
-        <div class="thumbs">
-          <label for="p1"><img src="images/shiba-1.png" alt="Thumbnail 1"></label>
-          <label for="p2"><img src="images/shiba-2.png" alt="Thumbnail 2"></label>
-          <label for="p3"><img src="images/shiba-3.png" alt="Thumbnail 3"></label>
-          <label for="p4"><img src="images/shiba-4.png" alt="Thumbnail 4"></label>
-          <label for="p5"><img src="images/shiba-5.png" alt="Thumbnail 5"></label>
+      <section class="section pets" aria-labelledby="more">
+        <div class="section-head">
+          <div>
+            <p>Whats new?</p>
+            <h2 id="more">See More Puppies</h2>
+          </div>
         </div>
-      </div>
+        <ul class="grid">
+          <li class="card-wrapper">
+            <article class="card">
+              <img
+                src="images/pet-1.png"
+                alt="Pomeranian White puppy"
+                width="264"
+                height="264"
+              />
+              <h3><a href="produit.html">MO231 - Pomeranian White</a></h3>
+              <p>
+                Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+              </p>
+              <p class="price">6.900.000 VND</p>
+            </article>
+          </li>
+          <li class="card-wrapper">
+            <article class="card">
+              <img
+                src="images/pet-2.png"
+                alt="Poodle Tiny Yellow puppy"
+                width="264"
+                height="264"
+              />
+              <h3><a href="produit.html">MO502 - Poodle Tiny Yellow</a></h3>
+              <p>
+                Gene: <strong>Female</strong> · Age: <strong>02 months</strong>
+              </p>
+              <p class="price">3.900.000 VND</p>
+            </article>
+          </li>
+          <li class="card-wrapper">
+            <article class="card">
+              <img
+                src="images/pet-3.png"
+                alt="Poodle Tiny Sepia puppy"
+                width="264"
+                height="264"
+              />
+              <h3><a href="produit.html">MO102 - Poodle Tiny Sepia</a></h3>
+              <p>
+                Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+              </p>
+              <p class="price">4.000.000 VND</p>
+            </article>
+          </li>
+          <li class="card-wrapper">
+            <article class="card">
+              <img
+                src="images/pet-4.png"
+                alt="Alaskan Malamute Grey puppy"
+                width="264"
+                height="264"
+              />
+              <h3><a href="produit.html">MO512 - Alaskan Malamute Grey</a></h3>
+              <p>
+                Gene: <strong>Male</strong> · Age: <strong>02 months</strong>
+              </p>
+              <p class="price">8.900.000 VND</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-      <div>
-        <h1>Shiba Inu Sepia</h1>
-        <p class="price">34.000.000 VND</p>
-        <a class="btn" href="#contact">Contact us</a>
-        <a class="btn btn-outline" href="#contact">Chat with Monito</a>
-        <table>
-          <tr><th scope="row">SKU</th><td>#1000078</td></tr>
-          <tr><th scope="row">Gender</th><td>Female</td></tr>
-          <tr><th scope="row">Age</th><td>2 Months</td></tr>
-          <tr><th scope="row">Size</th><td>Small</td></tr>
-          <tr><th scope="row">Color</th><td>Apricot &amp; Tan</td></tr>
-          <tr><th scope="row">Vaccinated</th><td>Yes</td></tr>
-        </table>
-      </div>
-    </section>
-
-    <section class="section pets" aria-labelledby="cust">
-      <div class="section-head">
-        <div>
-          <p>Happy families</p>
-          <h2 id="cust">Our lovely customer</h2>
-        </div>
-      </div>
-      <ul class="brands customers">
-        <li><img src="images/customer-1.png" alt="Customer with a pet 1"></li>
-        <li><img src="images/customer-2.png" alt="Customer with a pet 2"></li>
-        <li><img src="images/customer-3.png" alt="Customer with a pet 3"></li>
-        <li><img src="images/customer-4.png" alt="Customer with a pet 4"></li>
-        <li><img src="images/customer-5.png" alt="Customer with a pet 5"></li>
-      </ul>
-    </section>
-
-    <section class="section pets" aria-labelledby="more">
-      <div class="section-head">
-        <div>
-          <p>Whats new?</p>
-          <h2 id="more">See More Puppies</h2>
-        </div>
-      </div>
-      <ul class="grid">
-        <li class="card-wrapper"><article class="card"><img src="images/pet-1.png" alt="Pomeranian White puppy" width="264" height="264"><h3><a href="produit.html">MO231 - Pomeranian White</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">6.900.000 VND</p></article></li>
-        <li class="card-wrapper"><article class="card"><img src="images/pet-2.png" alt="Poodle Tiny Yellow puppy" width="264" height="264"><h3><a href="produit.html">MO502 - Poodle Tiny Yellow</a></h3><p>Gene: <strong>Female</strong> · Age: <strong>02 months</strong></p><p class="price">3.900.000 VND</p></article></li>
-        <li class="card-wrapper"><article class="card"><img src="images/pet-3.png" alt="Poodle Tiny Sepia puppy" width="264" height="264"><h3><a href="produit.html">MO102 - Poodle Tiny Sepia</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">4.000.000 VND</p></article></li>
-        <li class="card-wrapper"><article class="card"><img src="images/pet-4.png" alt="Alaskan Malamute Grey puppy" width="264" height="264"><h3><a href="produit.html">MO512 - Alaskan Malamute Grey</a></h3><p>Gene: <strong>Male</strong> · Age: <strong>02 months</strong></p><p class="price">8.900.000 VND</p></article></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="contact">
-    <p>Register now so you don't miss our programs</p>
-    <form>
-      <label for="email">Your email</label>
-      <input type="email" id="email" name="email" autocomplete="email" required>
-      <button class="btn" type="submit">Subscribe Now</button>
-    </form>
-    <p>© 2022 Monito. All rights reserved.</p>
-  </footer>
-
-</body>
+    <footer class="site-footer" id="contact">
+      <p>Register now so you don't miss our programs</p>
+      <form>
+        <label for="email">Your email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          autocomplete="email"
+          required
+        />
+        <button class="btn" type="submit">Subscribe Now</button>
+      </form>
+      <p>© 2022 Monito. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
