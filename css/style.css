@@ -714,3 +714,25 @@ a {
     grid-template-columns: 1fr 1fr;
   }
 }
+/* 13. Formes des bannières */
+.banner { position: relative; isolation: isolate; overflow: hidden; }
+.banner::before, .banner::after { content: ""; position: absolute; z-index: -1; border-radius: 99px; }
+
+@media (min-width: 768px) {
+  .banner { aspect-ratio: 1180 / 378; padding: 16px 40px; }
+
+  /* Accueil : forme beige à droite, bleu foncé à gauche */
+  #about { color: var(--blue-dark); }
+  #about::before { left: 51%; top: -59%; width: 66%; height: 168%; background: var(--beige); transform: rotate(-25deg); }
+  #about::after { left: -16%; top: 44%; width: 67%; height: 208%; background: var(--blue-dark); transform: rotate(28deg); }
+  #about .btn { background: var(--blue); color: var(--white); }
+
+  /* Adoption : texte à gauche, photo à droite */
+  .banner.adoption { background: #ffb775; text-align: left; }
+  .adoption img { order: 2; }
+  .adoption::before { left: -17%; top: -59%; width: 66%; height: 168%; background: var(--beige); transform: rotate(25deg); }
+
+  /* Catégorie : fond beige, forme bleue à droite */
+  #intro { background: var(--beige); }
+  #intro::before { left: 43%; top: -13%; width: 69%; height: 212%; background: var(--blue-dark); transform: rotate(-20deg); }
+}
